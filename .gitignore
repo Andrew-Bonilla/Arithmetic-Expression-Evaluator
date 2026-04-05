@@ -1,0 +1,7 @@
+lab1-*
+*.mbox
+*.o
+*.DS_Store
+cruncher
+stack-test
+

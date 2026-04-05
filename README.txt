@@ -1,0 +1,1 @@
+A command-line arithmetic expression evaluator written in C++ that parses and computes floating-point expressions with +, -, *, /, and ** (exponentiation) operators and parentheses. Implements Dijkstra's Two-Stack Algorithm for operator precedence parsing, with a custom stack class built on top of std::vector. Supports right-associative exponentiation matching Python behavior.
